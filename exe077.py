@@ -1,0 +1,2 @@
+tupla = ("dunga","atletico","curintia")
+
